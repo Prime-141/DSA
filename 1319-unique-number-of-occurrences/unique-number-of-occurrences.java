@@ -1,7 +1,7 @@
 import java.util.*;
 class Solution {
     public boolean uniqueOccurrences(int[] arr) {
-        HashMap<Integer,Integer> map = new HashMap<>();
+      /*  HashMap<Integer,Integer> map = new HashMap<>();
 
         for(int i=0; i<arr.length; i++)
         {
@@ -50,6 +50,25 @@ class Solution {
             }
             set.add(freq);
         }
-        return true; */
+        return true; */  
+
+        HashMap<Integer,Integer> map = new HashMap<>();
+
+        for(int num : arr)
+        {
+            map.put(num,map.getOrDefault(num,0)+1);
+        }
+
+        HashSet<Integer> set = new HashSet<>();
+        for(Integer val : map.values())
+        {
+            set.add(val);
+        }
+        if(map.size() == set.size())
+        {
+            return true;
+        }
+        return false;
+
     }
 }
