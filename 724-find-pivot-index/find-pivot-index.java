@@ -1,6 +1,6 @@
 class Solution {
     public int pivotIndex(int[] nums) {
-      /*  int n = nums.length;
+        int n = nums.length;
         int pref[] = new int[n];
         int suff[] = new int[n];
         for(int i=1; i<n; i++)
@@ -24,7 +24,7 @@ class Solution {
 
         // New optimize method 
 
-        int n = nums.length;
+       /* int n = nums.length;
         int sum=0;
         for(int i=0; i<n; i++)
         {
@@ -44,7 +44,7 @@ class Solution {
         return -1;
         */
 
-        int n = nums.length;
+      /*  int n = nums.length;
         int sum =0;
         for(int i=0; i<n; i++)
         {
@@ -62,6 +62,6 @@ class Solution {
             }
             currSum += nums[i];
         }
-        return -1;
+        return -1; */
     }
 }
