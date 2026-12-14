@@ -13,10 +13,10 @@ class Solution {
 
         if(!map.containsKey(ch))
         {
-            if(map.containsValue(word))
-            {
-                return false;
-            }
+           if(map.containsValue(word))
+           {
+            return false;
+           }
             map.put(ch,word);
         }
         else
